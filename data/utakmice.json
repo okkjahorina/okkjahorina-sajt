@@ -8,5 +8,66 @@
     "mjesto": "Sportska dvorana „Peki“, Pale",
     "nasi_poeni": 78,
     "njihovi_poeni": 63
+  },
+  {
+    "datum": "2026-10-25",
+    "selekcija": "Seniori",
+    "protivnik": "KK Sutjeska",
+    "teren": "Gosti",
+    "nasi_poeni": 72,
+    "njihovi_poeni": 76
+  },
+  {
+    "datum": "2026-11-04",
+    "selekcija": "Seniori",
+    "protivnik": "KK Bratunac",
+    "teren": "Domaći",
+    "mjesto": "Sportska dvorana „Peki“, Pale",
+    "nasi_poeni": 101,
+    "njihovi_poeni": 86
+  },
+  {
+    "datum": "2026-11-08",
+    "selekcija": "Seniori",
+    "protivnik": "KK Varda HE",
+    "teren": "Gosti",
+    "mjesto": "Višegrad",
+    "nasi_poeni": 113,
+    "njihovi_poeni": 106
+  },
+  {
+    "datum": "2026-11-15",
+    "selekcija": "Seniori",
+    "protivnik": "KK Radnik BNB",
+    "teren": "Domaći",
+    "mjesto": "Sportska dvorana „Peki“, Pale",
+    "nasi_poeni": 82,
+    "njihovi_poeni": 62
+  },
+  {
+    "datum": "2026-11-29",
+    "selekcija": "Seniori",
+    "protivnik": "KK Pliva",
+    "teren": "Domaći",
+    "mjesto": "Sportska dvorana „Peki“, Pale",
+    "nasi_poeni": 84,
+    "njihovi_poeni": 52
+  },
+  {
+    "datum": "2026-12-06",
+    "selekcija": "Seniori",
+    "protivnik": "KK Rogatica",
+    "teren": "Gosti",
+    "mjesto": "Rogatica",
+    "nasi_poeni": 89,
+    "njihovi_poeni": 79
+  },
+  {
+    "datum": "2026-12-13",
+    "vrijeme": "19:00",
+    "selekcija": "Seniori",
+    "protivnik": "KK Prijedor Spartak",
+    "teren": "Domaći",
+    "mjesto": "Sportska dvorana „Peki“, Pale"
   }
 ]
